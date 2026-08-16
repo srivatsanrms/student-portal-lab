@@ -7,3 +7,4 @@ void displayStudentProfile() {
 void updateStudentProfile() {
     std::cout << "Updating student profile..." << std::endl;
 }
+std::cout << "Displaying student profile information." << std::endl;
