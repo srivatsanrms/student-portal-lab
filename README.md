@@ -9,3 +9,9 @@ A small C++ console application that demonstrates student login, profile, dashbo
 Compile the application from the project directory:
 
     g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o student-portal
+## Run
+
+Start the compiled program:
+
+    ./student-portal
+
