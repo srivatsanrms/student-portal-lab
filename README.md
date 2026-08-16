@@ -18,3 +18,6 @@ Start the compiled program:
 ## Planned capabilities
 
 The portal will provide menu-driven login, profile, dashboard, and settings workflows.
+## Development workflow
+
+Each portal capability is developed on a dedicated feature branch and merged into `main` after a successful local build.
