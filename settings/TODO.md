@@ -1,0 +1,3 @@
+- Dark mode
+- Notifications
+- Language selection
