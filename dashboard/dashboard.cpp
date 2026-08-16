@@ -8,3 +8,4 @@ void displayDashboard() {
 void showDashboardSummary() {
     std::cout << "Dashboard summary loaded." << std::endl;
 }
+// Dashboard module reviewed
