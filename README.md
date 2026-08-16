@@ -4,3 +4,8 @@ A small C++ console application that demonstrates student login, profile, dashbo
 ## Requirements
 
 - A C++17-compatible compiler, such as Apple Clang or GCC.
+## Build
+
+Compile the application from the project directory:
+
+    g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o student-portal
