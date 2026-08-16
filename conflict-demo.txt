@@ -1,1 +1,1 @@
-Conflict Demo Version A
+Conflict Demo Version A and Version B merged successfully.
