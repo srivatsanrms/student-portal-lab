@@ -9,3 +9,4 @@ void updateSettings() {
     std::cout << "Updating settings." << std::endl;
 }
 // Settings module reviewed
+// Temporary settings change
