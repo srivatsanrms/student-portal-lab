@@ -4,3 +4,7 @@
 void displaySettings() {
     std::cout << "Settings Module" << std::endl;
 }
+
+void updateSettings() {
+    std::cout << "Updating settings." << std::endl;
+}
