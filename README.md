@@ -15,3 +15,6 @@ Start the compiled program:
 
     ./student-portal
 
+## Planned capabilities
+
+The portal will provide menu-driven login, profile, dashboard, and settings workflows.
