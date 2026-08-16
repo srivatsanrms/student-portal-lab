@@ -1,0 +1,6 @@
+#include "settings.h"
+#include <iostream>
+
+void displaySettings() {
+    std::cout << "Settings Module" << std::endl;
+}
