@@ -1,0 +1,3 @@
+- Add attendance widget
+- Add timetable widget
+- Add GPA summary
