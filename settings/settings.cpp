@@ -8,3 +8,4 @@ void displaySettings() {
 void updateSettings() {
     std::cout << "Updating settings." << std::endl;
 }
+// Settings module reviewed
